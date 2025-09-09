@@ -4,16 +4,12 @@ import org.esotericist.antiquecities.proxy.CommonProxy;
 
 import hunternif.mc.atlas.api.AtlasAPI;
 import hunternif.mc.atlas.api.TileAPI;
-import hunternif.mc.atlas.client.TextureSet;
 
 
 import hunternif.mc.atlas.AntiqueAtlasMod;
 import hunternif.mc.atlas.ext.ExtBiomeData;
 import hunternif.mc.atlas.ext.ExtTileIdMap;
-import hunternif.mc.atlas.network.PacketDispatcher;
-import hunternif.mc.atlas.network.bidirectional.PutBiomeTilePacket;
 
-import mcjty.lostcities.api.ILostCities;
 import mcjty.lostcities.api.ILostChunkGenerator;
 import mcjty.lostcities.api.ILostChunkInfo;
 import mcjty.lostcities.api.LostCityEvent;
@@ -28,10 +24,7 @@ import mcjty.lostcities.dimensions.world.lost.Railway;
 
 import mcjty.lostcities.dimensions.world.lost.cityassets.*;
 
-import net.minecraft.init.Blocks;
-import net.minecraft.util.ResourceLocation;
 import net.minecraft.world.World;
-import net.minecraft.world.chunk.ChunkPrimer;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.fml.common.SidedProxy;
 import net.minecraftforge.fml.common.Mod;
@@ -48,11 +41,10 @@ import java.util.ArrayList;
 
 @Mod(modid = AntiqueCities.MODID, name = AntiqueCities.NAME, version = AntiqueCities.VERSION, acceptedMinecraftVersions = "[1.12,1.12.2]", dependencies = AntiqueCities.dependencies)
 @Mod.EventBusSubscriber
-public class AntiqueCities
-{
+public class AntiqueCities {
     public static final String MODID = "antiquecities";
     public static final String NAME = "AntiqueCities";
-    public static final String VERSION = "1.0";
+    public static final String VERSION = "1.2.1";
     public static final String dependencies = "required-after:antiqueatlas@[1.12.2-4.4.9,);required-after:lostcities@1.12-2.0.10,)";
 
     private static Logger logger;
@@ -212,7 +204,7 @@ public class AntiqueCities
         
     }
     
-    @SidedProxy(clientSide="org.esotericist.antiquecities.proxy.ClientProxy", serverSide="org.esotericist.antiquecities.proxy.ServerProxy")
+    @SidedProxy(clientSide="proxy.org.esotericist.antiquecities.ClientProxy", serverSide="proxy.org.esotericist.antiquecities.ServerProxy")
     public static CommonProxy proxy;
 
     @EventHandler
