@@ -1,7 +1,7 @@
 # antiquecities
 compatibility mod for antique atlas and lost cities
 
-it isn't pretty as pretty as it could, it doesn't support all of the lost cities things, but it's more than we had to begin with.
+it isn't as pretty as it could, it doesn't support all of the lost cities things, but it's more than we had to begin with.
 
 as of 1.1, it is server safe. as of 1.2, it's core feature complete (with caveats). as of 1.2.1, it's 'good enough' for general use in my estimation.
 
