@@ -1,16 +1,15 @@
 [
 {
-  "modid": "antiquecities",
-  "name": "Antique Cities",
-  "description": "Lost Cities integration for Antique Atlas.",
+  "modid": "${mod_id}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
   "version": "${version}",
   "mcversion": "${mcversion}",
   "url": "",
-  "updateUrl": "",
-  "authorList": ["esotericist"],
+  "updateUrl": "https://www.curseforge.com/members/nischhelm/projects",
+  "authorList": ${mod_author},
   "credits": "",
   "logoFile": "",
-  "screenshots": [],
   "dependencies": []
 }
 ]
