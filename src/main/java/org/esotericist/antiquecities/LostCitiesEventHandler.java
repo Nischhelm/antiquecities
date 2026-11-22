@@ -154,13 +154,13 @@ public class LostCitiesEventHandler {
 
         int highwayx = info.getHighwayXLevel();
         int highwayz = info.getHighwayZLevel();
-        String highwaytile = "";
+        String highwaytile = null;
 
         if ((highwayx > highwayz) && (highwayx >= citylevel)) highwaytile = "highwayx";
         else if ((highwayz > highwayx) && (highwayz >= citylevel)) highwaytile = "highwayz";
         else if ((highwayx == highwayz) && (highwayx >= citylevel)) highwaytile = "highwayintersection";
 
-        if (highwaytile != "") putTile(tiles, world, highwaytile, X, Z, tiledownistall);
+        if (highwaytile != null) putTile(tiles, world, highwaytile, X, Z, tiledownistall);
     }
 
     private static void putTile(TileAPI tiles, World world, String name, int X, int Z, boolean occluded) {
