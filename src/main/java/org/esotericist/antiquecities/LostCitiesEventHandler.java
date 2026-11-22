@@ -109,10 +109,9 @@ public class LostCitiesEventHandler {
                     case 5: putTile(tiles, world, prefix + "floor4", X, Z, tiledownistall); break;
                     default:
                         putTile(tiles, world, prefix + "tall", X, Z, tiledownistall);
-                        if (tileupisoccludable) {
-                            tiles.deleteCustomGlobalTile(world, X, Z - 1);
+                        if (tileupisoccludable)
                             putTile(tiles, world, abovetile, X, Z - 1, true);
-                        } else
+                        else
                             putTile(tiles, world, "buildingtallroof", X, Z - 1, false);
                         break;
                 }
