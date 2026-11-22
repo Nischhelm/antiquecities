@@ -14,7 +14,7 @@ public class AntiqueCities {
     public static final String MODID = "antiquecities";
     public static final String NAME = "AntiqueCities";
     public static final String VERSION = "1.2.1";
-    public static final String dependencies = "required-after:antiqueatlas@[1.12.2-4.4.9,);required-after:lostcities@1.12-2.0.10,)";
+    public static final String dependencies = "required-after:antiqueatlas@[1.12.2-4.4.9,);required-after:lostcities@[1.12-2.0.10,)";
     private static Logger logger;
     
     @SidedProxy(clientSide = "org.esotericist.antiquecities.proxy.ClientProxy", serverSide = "org.esotericist.antiquecities.proxy.CommonProxy")
