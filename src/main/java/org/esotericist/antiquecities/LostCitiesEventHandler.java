@@ -133,7 +133,7 @@ public class LostCitiesEventHandler {
                         BuildingPart parkType = info.parkType;
 
                         if (streetType == BuildingInfo.StreetType.PARK) {
-                            if (StringUtils.lowerCase(parkType.getName()).contains("fountain"))
+                            if (parkType != null && StringUtils.lowerCase(parkType.getName()).contains("fountain"))
                                 putTile(tiles, world, "fountain", X, Z, tiledownistall);
                             else
                                 putTile(tiles, world, "park", X, Z, tiledownistall);
