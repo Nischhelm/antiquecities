@@ -67,7 +67,6 @@ public class ClientProxy extends CommonProxy {
         TextureSet trainrampleftocc = newTile("trainrampleftoccluded");
         TextureSet trainramprightocc = newTile("trainramprightoccluded");
         TextureSet trainstationopenocc = newTile("trainstationopenoccluded");
-        TextureSet trainstationroofedocc = newTile("trainstationroofedoccluded");
 
         TextureSet ruinfloor1occ = newTile("ruinfloor1occluded");
         TextureSet ruinfloor2occ = newTile("ruinfloor2occluded");

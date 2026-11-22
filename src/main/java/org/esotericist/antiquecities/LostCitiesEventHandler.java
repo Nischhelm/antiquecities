@@ -37,7 +37,6 @@ public class LostCitiesEventHandler {
         occludable.add("trainrampleft");
         occludable.add("trainrampright");
         occludable.add("trainstationopen");
-        occludable.add("trainstationroofed");
         occludable.add("street");
         occludable.add("bridgexopen");
         occludable.add("bridgezopen");
@@ -117,7 +116,7 @@ public class LostCitiesEventHandler {
                 }
             } else {
                 switch (railtype) {
-                    case STATION_SURFACE: putTile(tiles, world, "trainstationroofed", X, Z, tiledownistall); break;
+                    case STATION_SURFACE: putTile(tiles, world, "trainstationroofed", X, Z, false); break;
                     case STATION_EXTENSION_SURFACE: putTile(tiles, world, "trainstationopen", X, Z, tiledownistall); break;
                     case GOING_DOWN_TWO_FROM_SURFACE:
                     case GOING_DOWN_ONE_FROM_SURFACE:
