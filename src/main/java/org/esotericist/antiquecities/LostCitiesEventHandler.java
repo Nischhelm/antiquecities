@@ -38,10 +38,10 @@ public class LostCitiesEventHandler {
         occludable.add("trainrampright");
         occludable.add("trainstationopen");
         occludable.add("street");
-        occludable.add("bridgexopen");
-        occludable.add("bridgezopen");
-        occludable.add("bridgexcovered");
-        occludable.add("bridgezcovered");
+        occludable.add("bridge_openx");
+        occludable.add("bridge_openz");
+        occludable.add("bridge_coveredx");
+        occludable.add("bridge_coveredz");
         occludable.add("highwayx");
         occludable.add("highwayz");
         occludable.add("highwayintersection");
