@@ -39,6 +39,7 @@ public class ClientProxy extends CommonProxy {
         TextureSet ruinfloor2 = newTile("ruinfloor2");
         TextureSet ruinfloor3 = newTile("ruinfloor3");
         TextureSet ruinfloor4 = newTile("ruinfloor4");
+        TextureSet ruintall = newTile("ruintall");
 
         TextureSet highwayx = newTile("highwayx");
         TextureSet highwayz = newTile("highwayz");
@@ -72,6 +73,7 @@ public class ClientProxy extends CommonProxy {
         TextureSet ruinfloor2occ = newTile("ruinfloor2occluded");
         TextureSet ruinfloor3occ = newTile("ruinfloor3occluded");
         TextureSet ruinfloor4occ = newTile("ruinfloor4occluded");
+        TextureSet ruintallocc = newTile("ruintalloccluded");
 
         TextureSet highwayxocc = newTile("highwayxoccluded");
         TextureSet highwayzocc = newTile("highwayzoccluded");

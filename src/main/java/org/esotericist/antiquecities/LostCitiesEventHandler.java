@@ -55,6 +55,8 @@ public class LostCitiesEventHandler {
 
         occluding.add("buildingtall");
         occluding.add("buildingtalloccluded");
+        occluding.add("ruintall");
+        occluding.add("ruintalloccluded");
 
         trainpart.add("trainstationopen");
         trainpart.add("trainstationroofed");
@@ -107,7 +109,7 @@ public class LostCitiesEventHandler {
                     case 5: putTile(tiles, world, prefix + "floor4", X, Z, tiledownistall); break;
                     default:
                         putTile(tiles, world, prefix + "tall", X, Z, tiledownistall);
-                        if ((tileupisoccludable) && (prefix == "building")) {
+                        if (tileupisoccludable) {
                             tiles.deleteCustomGlobalTile(world, X, Z - 1);
                             putTile(tiles, world, abovetile, X, Z - 1, true);
                         } else
