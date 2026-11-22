@@ -174,7 +174,7 @@ public class LostCitiesEventHandler {
         String tilename = "";
         if (tileID != -1) {
             tilename = ExtTileIdMap.instance().getPseudoBiomeName(tileID);
-            StringUtils.removeEnd(tilename, "Tile");
+            tilename = StringUtils.removeEnd(tilename, "Tile");
         }
         return tilename;
     }
