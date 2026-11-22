@@ -5,12 +5,9 @@ import hunternif.mc.atlas.api.AtlasAPI;
 import hunternif.mc.atlas.api.TileAPI;
 import hunternif.mc.atlas.ext.ExtBiomeData;
 import hunternif.mc.atlas.ext.ExtTileIdMap;
-import mcjty.lostcities.api.ILostChunkGenerator;
-import mcjty.lostcities.api.ILostChunkInfo;
 import mcjty.lostcities.api.LostCityEvent;
 import mcjty.lostcities.api.RailChunkType;
 import mcjty.lostcities.dimensions.world.LostCityChunkGenerator;
-import mcjty.lostcities.dimensions.world.WorldTypeTools;
 import mcjty.lostcities.dimensions.world.lost.BuildingInfo;
 import mcjty.lostcities.dimensions.world.lost.Railway;
 import mcjty.lostcities.dimensions.world.lost.cityassets.BuildingPart;
@@ -84,22 +81,18 @@ public class LostCitiesEventHandler {
         String abovetile = getTile(dimension, X, Z - 1);
         boolean tileupisoccludable = occludable.contains(abovetile);
 
-        ILostChunkGenerator generator = event.getGenerator();
-        LostCityChunkGenerator provider = WorldTypeTools.getChunkGenerator(dimension);
-
-        ILostChunkInfo chunkinfo = generator.getChunkInfo(X, Z);
-
+        LostCityChunkGenerator provider = (LostCityChunkGenerator) event.getGenerator();
         BuildingInfo info = BuildingInfo.getBuildingInfo(X, Z, provider);
 
-        String buildingtype = chunkinfo.getBuildingType();
-        int floors = chunkinfo.getNumFloors();
-        RailChunkType railtype = chunkinfo.getRailType();
+        String buildingtype = info.getBuildingType();
+        int floors = info.getNumFloors();
+        RailChunkType railtype = info.getRailType();
         int citylevel = info.cityLevel;
 
-        if (chunkinfo.isCity()) {
+        if (info.isCity()) {
             if (buildingtype != null) {
                 String prefix = "building";
-                if (chunkinfo.getRuinLevel() > 0) prefix = "ruin";
+                if (info.getRuinLevel() > 0) prefix = "ruin";
 
                 switch (floors) {
                     case 1: putTile(tiles, world, prefix + "floor1", X, Z, tiledownistall); break;
